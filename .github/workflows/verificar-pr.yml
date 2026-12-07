@@ -1,0 +1,35 @@
+# Compila y prueba cada PR (el de Dependabot incluido) y cada push a main. El
+# revisor de herramientas-dev fusiona solo los PRs de Dependabot con este check
+# en verde: sin él, un PR de este repo queda esperando para siempre.
+name: Verificar PR
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: verificar-${{ github.ref }}
+  cancel-in-progress: true
+
+# Solo lee el código: `mvn verify` ejecuta plugins de terceros y no debe
+# encontrar un token que escriba.
+permissions:
+  contents: read
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+      # Incluye PropiedadDeMascotasTest y SeguridadWebTest, que defienden el
+      # control de acceso (regla 1 del CLAUDE.md).
+      - run: mvn -B verify
