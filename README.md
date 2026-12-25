@@ -97,3 +97,12 @@ src/main/java/cl/jesus/appmanagepets/
 ## Autor
 
 Jesús Seiler — [seiler18.github.io/Curriculo](https://seiler18.github.io/Curriculo/)
+
+## Licencia
+
+© 2026 Jesús Seiler. Licencia dual, a elección de quien lo use:
+
+- **AGPL-3.0-or-later** ([`LICENSE`](LICENSE)): uso libre conservando el crédito
+  ([`NOTICE`](NOTICE)) y publicando el código de cualquier versión modificada que
+  se distribuya o se ofrezca por red.
+- **Licencia comercial** ([`LICENCIA-COMERCIAL.md`](LICENCIA-COMERCIAL.md)).

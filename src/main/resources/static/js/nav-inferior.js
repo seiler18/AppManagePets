@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — AppManagePets
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-AppManagePets-Comercial
+
 // Marca el item activo de la cinta inferior: gana el enlace cuyo href es el
 // prefijo mas largo de la ruta actual ("/" solo coincide exacto).
 (function () {

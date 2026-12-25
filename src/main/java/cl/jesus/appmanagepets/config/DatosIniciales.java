@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — AppManagePets
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-AppManagePets-Comercial
+
 package cl.jesus.appmanagepets.config;
 
 import java.util.List;

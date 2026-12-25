@@ -1,0 +1,15 @@
+AppManagePets
+Copyright (C) 2026 Jesús Seiler (https://github.com/seiler18)
+
+Este programa es software libre bajo la GNU Affero General Public License,
+versión 3 o posterior (archivo LICENSE), o bajo una licencia comercial del
+autor (LICENCIA-COMERCIAL.md), a elección de quien lo use.
+
+Término adicional según la sección 7(b) de la AGPL-3.0: toda copia o versión
+modificada debe conservar este aviso y el crédito «AppManagePets — creado por
+Jesús Seiler» en su documentación y, si la tiene, en la pantalla «Acerca de».
+
+Componentes de terceros, con su propia licencia:
+- Spring Boot, Spring Security y Thymeleaf: Apache-2.0.
+- Lombok: MIT. Controlador JDBC de PostgreSQL: BSD-2-Clause.
+- H2: MPL-2.0 o EPL-1.0. Solo se usa en desarrollo y en las pruebas.
