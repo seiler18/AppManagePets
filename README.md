@@ -8,7 +8,7 @@ Unifica dos ejercicios anteriores (`RegistroPersona` y `RegistroMascota`) en una
 sola aplicación, ahora con autenticación, validación y control de propiedad.
 
 **Aplicación en vivo:** ver el enlace en el portafolio de
-[seiler18.github.io/Curriculo](https://seiler18.github.io/Curriculo/)
+[jesusseiler.com/Curriculo](https://jesusseiler.com/Curriculo/)
 
 ## Stack
 
@@ -96,7 +96,7 @@ src/main/java/cl/jesus/appmanagepets/
 
 ## Autor
 
-Jesús Seiler — [seiler18.github.io/Curriculo](https://seiler18.github.io/Curriculo/)
+Jesús Seiler — [jesusseiler.com/Curriculo](https://jesusseiler.com/Curriculo/)
 
 ## Licencia
 
