@@ -100,7 +100,7 @@ Jesús Seiler — [jesusseiler.com/Curriculo](https://jesusseiler.com/Curriculo/
 
 ## Licencia
 
-© 2026 Jesús Seiler. Licencia dual, a elección de quien lo use:
+© 2026-2027 Jesús Seiler. Licencia dual, a elección de quien lo use:
 
 - **AGPL-3.0-or-later** ([`LICENSE`](LICENSE)): uso libre conservando el crédito
   ([`NOTICE`](NOTICE)) y publicando el código de cualquier versión modificada que
